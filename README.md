@@ -1,3 +1,3 @@
 # My First Project
 
-This is a practise project for lerning GitHub.
+This is a practice project for learning GitHub.
